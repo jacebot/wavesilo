@@ -157,7 +157,7 @@ export const LEGAL: Record<string, LegalDoc> = {
 
         <h2>Private and offline, on purpose</h2>
         <p>
-          No telemetry, no account, no upload of your creative library. Your sounds, and the way
+          No data harvesting, no account, no upload of your creative library. Your sounds, and the way
           you organize them, stay on your computer. See the <a href="/privacy">Privacy Policy</a>{' '}
           for the few limited cases where the app ever touches the network.
         </p>

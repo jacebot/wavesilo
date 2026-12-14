@@ -18,7 +18,7 @@ export const faqs = [
   { q: 'Is Pro a subscription?', a: 'No. Pro is a single $69 purchase. It’s yours forever, with no recurring fees, and it keeps working offline.' },
   { q: 'What do I get with Pro?', a: 'Everything in Free with no limits: your entire library past the 1,000-sample cap, plus the audition console, which repitches and time-stretches any preview to your project’s BPM and key. New Pro features are included as they ship.' },
   { q: 'How does the 14-day trial work?', a: 'Every install includes a 14-day full-Pro trial, with no account or card. When it ends, the app stays yours as the Free tier (up to 1,000 samples); unlock Pro anytime to remove the cap.' },
-  { q: 'Do I need an account or internet?', a: 'No account, and it runs fully offline. The only network activity is an optional check for app updates and, if you buy Pro, a one-time license activation. No telemetry; nothing about your library ever leaves your machine.' },
+  { q: 'Do I need an account or internet?', a: 'No account, and it runs fully offline. The only network activity is an optional check for app updates and, if you buy Pro, a one-time license activation. No data harvesting; nothing about your library ever leaves your machine.' },
   { q: 'Where does my data live? Will it touch my files?', a: 'Everything is a local database on your computer. Your audio files are never moved, copied, renamed, or modified. Organizing is non-destructive.' },
   { q: 'What formats are supported?', a: 'WAV, AIFF, MP3, FLAC, and OGG, plus MIDI. MIDI plays through a built-in synth with a piano-roll preview.' },
   { q: 'Will it handle my huge collection?', a: 'Yes. It scans and indexes tens of thousands of samples in the background while you keep browsing.' },
@@ -318,9 +318,10 @@ export default function App() {
             </article>
 
             <article className="cell a-data">
+              <span className="ey">Private by design</span>
               <h3>Your data, on your disk</h3>
               <div className="mark" aria-hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M4 7c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3z" /><path d="M4 7v10c0 1.7 3.6 3 8 3s8-1.3 8-3V7" /></svg></div>
-              <p>A local SQLite library. No subscription, no cloud, no account. Fully offline.</p>
+              <p>No account. No upload. No data harvesting. Your samples never leave your computer.</p>
             </article>
 
             <article className="cell a-fmt">
