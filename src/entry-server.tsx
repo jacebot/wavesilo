@@ -4,9 +4,9 @@ import { LEGAL } from './legal'
 
 const SITE = 'https://wavesilo.com'
 const OG_IMAGE = `${SITE}/og.png`
-const HOME_TITLE = 'Wave Silo | Offline Sample Manager'
+const HOME_TITLE = 'Wave Silo | Offline Audio Sample Manager'
 const HOME_DESC =
-  'Offline sample manager for music producers: waveform preview, real BPM and key detection, tags, and drag-and-drop into your DAW. Mac, Windows, Linux.'
+  'Offline audio sample manager for music producers: waveform preview, real BPM and key detection, tags, and drag-and-drop into your DAW. Mac, Windows, Linux.'
 
 const escAttr = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')

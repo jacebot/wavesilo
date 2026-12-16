@@ -220,12 +220,12 @@ export default function App() {
       <main id="top">
         <section className="hero">
           <div className="hero-copy">
-            <p className="eyebrow">A serious sample library manager</p>
-            <h1>Your samples,<br /><span className="grad">finally organized.</span></h1>
+            <p className="eyebrow">Offline audio sample manager</p>
+            <h1>Every sample you own,<br /><span className="grad">one search away.</span></h1>
             <p className="lead">
-              Wave Silo makes your messy sample folders actually searchable: waveform preview,
-              real BPM &amp; key analysis, plus tags and ratings. Audition a sound, then drag it
-              straight onto a track in your DAW. All local, no subscription, no account.
+              Wave Silo reads every folder you point it at: waveform preview, real BPM &amp; key,
+              tags and ratings. Audition a sound, then drag it straight into your DAW.
+              All local, no subscription, no account.
             </p>
             <div className="cta">
               <a className="btn btn-primary" href="#download">Try Pro Free</a>
@@ -273,7 +273,7 @@ export default function App() {
         </section>
 
         <section id="features" className="features">
-          <h2>Dig Deep&hellip;<br />Rediscover all your samples, presets, and MIDI files.</h2>
+          <h2>Dig Deep&hellip;<br />Rediscover all your audio samples, presets, and MIDI files.</h2>
           <div className="bento">
             <article className="cell a-ai">
               <div className="head">

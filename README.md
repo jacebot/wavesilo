@@ -6,7 +6,7 @@
 
 ### Your samples, finally organized.
 
-A fast, **offline** sample library manager — waveform preview, real **BPM &amp; key** analysis,
+A fast, **offline** audio sample manager — waveform preview, real **BPM &amp; key** analysis,
 and **drag straight into your DAW**. Own‑your‑data, no account, no subscription.
 
 <p>

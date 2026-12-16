@@ -89,13 +89,13 @@ export const LEGAL: Record<string, LegalDoc> = {
   // obfuscation, exact DSP algorithms, or infra. Keep it that way.
   '/tech': {
     title: 'Under the hood',
-    metaTitle: 'How Wave Silo Works: The Tech Behind the Sample Manager',
+    metaTitle: 'How Wave Silo Works: The Tech Behind the Audio Sample Manager',
     metaDescription:
-      'Under the hood of Wave Silo, the offline sample manager: on-device BPM and key detection, native drag-and-drop into any DAW, and a local library that scales to tens of thousands of samples.',
+      'Under the hood of Wave Silo, the offline audio sample manager: on-device BPM and key detection, native drag-and-drop into any DAW, and a local library that scales to tens of thousands of samples.',
     body: (
       <>
         <p className="lede">
-          Wave Silo is a sample manager built to be fast, private, and genuinely native.
+          Wave Silo is an audio sample manager built to be fast, private, and genuinely native.
           Here&rsquo;s how it works, for people who like to know what&rsquo;s actually running on
           their machine.
         </p>
@@ -124,7 +124,7 @@ export const LEGAL: Record<string, LegalDoc> = {
         />
         <h2>Built for huge libraries</h2>
         <p>
-          A serious sample library manager has to scale. Wave Silo indexes tens of thousands of
+          A serious audio sample manager has to scale. Wave Silo indexes tens of thousands of
           samples in the background while you keep browsing, and audio decoding is offloaded to
           background workers so the interface never stutters. Everything lives in a fast local
           database, so fuzzy search, the folder tree, favorites, star ratings, tags, and the A&ndash;Z
