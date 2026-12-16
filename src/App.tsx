@@ -220,7 +220,7 @@ export default function App() {
       <main id="top">
         <section className="hero">
           <div className="hero-copy">
-            <p className="eyebrow">Offline audio sample library manager</p>
+            <p className="eyebrow">A serious sample library manager</p>
             <h1>Your samples,<br /><span className="grad">finally organized.</span></h1>
             <p className="lead">
               Wave Silo makes your messy sample folders actually searchable: waveform preview,
@@ -273,7 +273,7 @@ export default function App() {
         </section>
 
         <section id="features" className="features">
-          <h2>Dig Deep&hellip;<br />Rediscover all your audio samples, presets, and MIDI files.</h2>
+          <h2>Dig Deep&hellip;<br />Rediscover all your samples, presets, and MIDI files.</h2>
           <div className="bento">
             <article className="cell a-ai">
               <div className="head">
